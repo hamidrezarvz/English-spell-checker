@@ -40,10 +40,15 @@ Type "exit" to quit the program.
 Project Structure
 
 English-Spell-Checker/
+
 │
+
 ├── spell_checker.py
+
 ├── requirements.txt
+
 ├── README.md
+
 └── .gitignore
 
 Purpose
