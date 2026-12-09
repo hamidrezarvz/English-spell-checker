@@ -55,7 +55,7 @@ Purpose
 
 This is one of my first Python projects, created to practice Python programming, working with dictionaries, string processing, and basic spelling correction algorithms.
 
-👨‍💻 Author
+Author
 
 Created by hamidreza as a personal learning project.
 
